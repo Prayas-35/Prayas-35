@@ -23,5 +23,3 @@
 ### [Blowhorn](https://github.com/blowhorn-ai/blowhorn-site)
 
 - Ported Layer5's CI/CD workflows, including PR preview builds and automated review workflows ([#495](https://github.com/blowhorn-ai/blowhorn-site/pull/495))
-
-[View all my merged contributions →](https://github.com/pulls?q=is%3Apr+author%3APrayas-35+is%3Amerged)
